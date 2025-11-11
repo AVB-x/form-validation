@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <img src="img/aa582ecd-b47c-401e-b360-c41be816567f.jpg" alt="">
+
+    <div>
+        <h1>Registration Form</h1>
+
+        <form id="myForm" onsubmit="return validateForm()">
+            <header>
+                <p id="errorMessage1"></p> 
+                <input type="text" id="fname" placeholder="Name"><br><br>
+                <p id="errorMessage2"></p>
+                <input type="text" id="subject" placeholder="Subject"><br><br>
+                <p id="errorMessage3"></p>
+                <input type="email" id="email" placeholder="Email"><br><br>        
+                <p id="errorMessage4"></p>
+                <input type="number" id="phone" placeholder="Phone Number"><br><br>
+                <p id="errorMessage5"></p>
+                <input type="password" id="password" placeholder="Password"><br><br>
+                <p id="errorMessage6"></p>
+                <input type="password" id="confirmPassword" placeholder="Confirm Password"><br><br>
+            </header>
+            <label>Gender:</label>
+            <p id="errorMessage7"></p>  
+            <label><input type="radio" name="gender" value="Male"> Male</label>
+            <label><input type="radio" name="gender" value="Female"> Female</label>
+            <label><input type="radio" name="gender" value="Other"> Other</label><br><br>
+
+            <label>
+                <p id="errorMessage8"></p>
+                <input type="checkbox" id="term"> I agree to the terms and conditions
+            </label><br><br>
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
